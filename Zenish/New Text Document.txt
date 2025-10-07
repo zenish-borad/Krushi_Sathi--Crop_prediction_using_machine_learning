@@ -1,0 +1,14 @@
+for Virtual evn  
+python3 -m venv Venv
+
+run in Command prompt
+env\Scripts\activate
+
+$ pip install -r requirements.txt
+
+for running Django Scripts
+
+python manage.py makemigrations
+python manage.py migrate
+
+python manage.py runserver
